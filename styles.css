@@ -232,3 +232,9 @@ html[dir="rtl"] .help-faq summary{padding:17px 0 17px 32px}
 html[dir="rtl"] .help-faq summary:after{right:auto;left:3px}
 html[dir="rtl"] .safety-list li{flex-direction:row}
 @media(max-width:700px){.help-section{padding-top:70px;padding-bottom:75px}.help-panel{padding:25px 22px;grid-template-columns:1fr;gap:20px}.help-tabs{grid-template-columns:1fr}.help-tab{justify-content:flex-start;min-height:53px;padding:10px 20px;border-bottom:0;border-left:3px solid transparent}.help-tab.is-active{border-left-color:#25D366;border-bottom-color:transparent}.safety-list{grid-template-columns:1fr;gap:16px}.help-panel h3{font-size:25px}}
+
+.help-search-wrap{display:flex;align-items:center;gap:11px;width:100%;margin:0 0 17px;padding:0 15px;height:46px;border:1px solid #e3ebe5;border-radius:10px;background:#f8fbf8;color:#008069}
+.help-search-wrap>span{font-size:23px;line-height:1}
+.help-search-wrap input{min-width:0;flex:1;height:100%;border:0;outline:0;background:transparent;color:#075E54;font:500 12px inherit}
+.help-search-wrap input::placeholder{color:#8a9990}
+.help-no-results{padding:18px 0;color:#667781;font-size:11px}
