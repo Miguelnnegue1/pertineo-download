@@ -287,3 +287,10 @@ html[dir="rtl"] .safety-list li{flex-direction:row}
  .policy-footer{padding:18px 0;gap:12px;flex-wrap:wrap}
  .policy-footer>span{width:100%;order:3}
 }
+
+
+/* Nueva función anunciada: estados y retransmisiones en directo */
+.feature-status{display:inline-flex;align-items:center;margin-top:12px;padding:6px 9px;border-radius:20px;background:#eff5cf;color:#1a1d1b;font-size:9px;font-weight:800;letter-spacing:.25px}
+.feature-live .feature-symbol{color:#008069}
+@media(min-width:851px){.feature:last-child:nth-child(3n+1){grid-column:2}}
+@media(max-width:850px){.feature:last-child:nth-child(odd){grid-column:1/-1}}
