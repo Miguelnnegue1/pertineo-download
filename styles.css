@@ -19,3 +19,83 @@
 .steps-grid p{font-size:11px;line-height:1.8;color:var(--muted);margin:0}
 .device-match{outline:2px solid #b7f36b70;outline-offset:3px}
 @media(max-width:700px){.intro-layout{grid-template-columns:1fr;gap:18px}.intro-points{grid-template-columns:1fr;gap:20px;margin-top:35px}.steps-grid{grid-template-columns:1fr}.introduction{padding-top:75px;padding-bottom:55px}.how-it-works{padding-top:35px;padding-bottom:65px}}
+
+
+/* Identidad visual oficial de la app PERTINEO */
+:root{--bg:#f5f6f5;--bg2:#ffffff;--ink:#252a27;--muted:#737a76;--green:#c7f000;--green2:#c7f000;--line:#e4e7e4;--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--display:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+html,body{background:#f5f6f5;color:#252a27}
+body{background:#f5f6f5}
+.ambient{display:none}
+.topbar,.footer{color:#252a27}
+.topbar{border-bottom-color:#e4e7e4}
+.brand{color:#1a1d1b}
+.brand img{width:42px;height:42px;object-fit:contain}
+.brand-dot{color:#c7f000}
+.nav-links{color:#646b66}
+.nav-links a:hover,.footer a:hover{color:#1a1d1b}
+.nav-cta{border-color:#e4e7e4;color:#1a1d1b;background:#fff;border-radius:10px}
+.nav-cta span,.text-link span{color:#1a1d1b}
+.hero{background:#f5f6f5}
+.eyebrow{color:#737a76}
+.pulse{background:#c7f000;box-shadow:0 0 0 4px rgba(199,240,0,.18)}
+h1{color:#1a1d1b}
+h1 span,.section-heading h2 span{color:#1a1d1b;background:linear-gradient(transparent 62%,#c7f000 62%)}
+.hero-text{color:#737a76}
+.button-primary{background:#c7f000;color:#1a1d1b;box-shadow:none}
+.button-primary:hover{background:#b8df00}
+.text-link{color:#1a1d1b}
+.platform-note{color:#737a76}
+.check{color:#1a1d1b}
+.hero-art{background:transparent}
+.orbit{border-color:rgba(26,29,27,.13)}
+.orbit-a,.orbit-b{border-color:rgba(26,29,27,.12)}
+.glow-core{background:rgba(199,240,0,.2)}
+.app-window{background:#fff;border:1px solid #e4e7e4;box-shadow:0 20px 60px rgba(24,28,25,.12);color:#252a27;transform:rotate(-2deg)}
+.window-head{background:#fff;border-bottom-color:#e4e7e4}
+.window-brand img{width:28px;height:28px;object-fit:contain}
+.window-body{background:#f5f6f5}
+.mock-sidebar{background:#fff;border-right:1px solid #e4e7e4}
+.mock-avatar{background:#eff5cf;color:#1a1d1b}
+.mock-avatar.active{outline-color:#c7f000}
+.mock-plus{color:#737a76}
+.mock-kicker{color:#737a76}
+.mock-title{color:#1a1d1b}
+.mock-subtitle{color:#737a76}
+.mock-card{border-color:#e4e7e4;box-shadow:0 3px 12px rgba(24,28,25,.04)}
+.mock-lines i{background:#f0f2f0}
+.floating-chip{background:#fff;border:1px solid #e4e7e4;color:#252a27;box-shadow:0 10px 30px rgba(24,28,25,.10)}
+.chip-icon,.online-dot{color:#1a1d1b;background:#c7f000}
+.platform-strip{border-color:#e4e7e4;color:#252a27;background:#fff}
+.platform-strip span{color:#737a76}
+.platform-strip i{background:#c7f000}
+.section-heading h2,.privacy h2,.final-cta h2,.intro-heading h2{color:#1a1d1b}
+.section-heading p,.privacy p,.final-cta p,.intro-copy p,.intro-points p,.steps-grid p{color:#737a76}
+.download-card{background:#fff;border:1px solid #e4e7e4;box-shadow:0 3px 14px rgba(24,28,25,.035)}
+.download-card.featured{border-color:#c7f000;box-shadow:0 8px 26px rgba(24,28,25,.06)}
+.download-card h3,.download-card .card-label{color:#1a1d1b}
+.download-card p,.download-card ul{color:#737a76}
+.platform-icon{background:#eff5cf;color:#1a1d1b}
+.windows-icon{background:#eff5cf;color:#1a1d1b}
+.download-card li:before{color:#1a1d1b}
+.button-dark{background:#1a1d1b;color:#fff;border-color:#1a1d1b}
+.recommended{background:#c7f000;color:#1a1d1b}
+.version,.download-footnote{color:#737a76}
+.download-footnote a,.privacy a{color:#1a1d1b;text-decoration:underline;text-decoration-color:#c7f000;text-decoration-thickness:2px;text-underline-offset:3px}
+.feature-grid{background:#e4e7e4;border-color:#e4e7e4}
+.feature{background:#fff}
+.feature-symbol{color:#1a1d1b}
+.feature h3,.steps-grid h3{color:#1a1d1b}
+.feature p{color:#737a76}
+.privacy{background:#1a1d1b;border:0;color:#fff}
+.privacy .eyebrow{color:#c7f000}
+.privacy h2{color:#fff}
+.privacy p{color:#e4e7e4}
+.privacy a{color:#c7f000}
+.privacy-mark{background:#c7f000;color:#1a1d1b}
+.steps-grid article{background:#fff;border-color:#e4e7e4}
+.steps-grid article>span{background:#eff5cf;color:#1a1d1b}
+.final-cta{color:#252a27}
+.footer{border-top-color:#e4e7e4;color:#737a76}
+.footer .brand{color:#1a1d1b}
+.toast{background:#c7f000;color:#1a1d1b}
+@media(max-width:600px){.hero-art{background:transparent}.topbar{background:#f5f6f5}}
