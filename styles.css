@@ -99,3 +99,69 @@ h1 span,.section-heading h2 span{color:#1a1d1b;background:linear-gradient(transp
 .footer .brand{color:#1a1d1b}
 .toast{background:#c7f000;color:#1a1d1b}
 @media(max-width:600px){.hero-art{background:transparent}.topbar{background:#f5f6f5}}
+
+
+/* Paleta cromática oficial PERTINEO: verdes de marca y tonos complementarios */
+:root{
+ --bg:#F0F2F5;--bg2:#FFFFFF;--ink:#111B21;--muted:#667781;
+ --green:#25D366;--green2:#00A884;--line:rgba(17,27,33,.12);
+ --pertineo-deep:#075E54;--pertineo-mid:#128C7E;--pertineo-action:#008069;
+ --pertineo-lime:#B9E000;--pertineo-soft:#E7F8DE;--pertineo-chat:#D9FDD3;
+ --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+ --display:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif
+}
+body,html{background:#F0F2F5;color:#111B21}
+.topbar{border-bottom-color:rgba(17,27,33,.12)}
+.brand{color:#075E54}.brand-dot{color:#25D366}
+.nav-links{color:#667781}.nav-links a:hover,.footer a:hover{color:#008069}
+.nav-cta{background:#fff;border:1px solid rgba(17,27,33,.12);color:#075E54}
+.nav-cta span,.text-link span{color:#00A884}
+.hero{background:#F0F2F5}
+.eyebrow{color:#008069}
+.pulse{background:#25D366;box-shadow:0 0 0 4px rgba(37,211,102,.16)}
+h1{color:#111B21}
+h1 span,.section-heading h2 span,.intro-heading h2 span{color:#075E54;background:linear-gradient(transparent 65%,#B9E000 65%)}
+.hero-text,.section-heading p,.intro-copy p,.intro-points p,.steps-grid p{color:#667781}
+.button-primary{background:linear-gradient(135deg,#008069 0%,#25D366 100%);color:#fff;box-shadow:0 8px 24px rgba(0,128,105,.18)}
+.button-primary:hover{background:linear-gradient(135deg,#075E54 0%,#00A884 100%)}
+.text-link{color:#075E54}
+.platform-note{color:#667781}.check{color:#00A884}
+.orbit{border-color:rgba(0,128,105,.16)}.glow-core{background:rgba(37,211,102,.15)}
+.app-window{background:#fff;color:#111B21;border-color:#e5e9e7;box-shadow:0 25px 70px rgba(17,27,33,.13)}
+.window-head{background:#fff;border-bottom-color:#e9edef}
+.window-body{background:#F0F2F5}
+.mock-sidebar{background:#fff;border-right:1px solid #e9edef}
+.mock-avatar{background:#D9FDD3;color:#075E54}
+.mock-avatar.active{outline-color:#25D366}
+.mock-avatar:nth-child(2){background:#E7F8DE}.mock-avatar:nth-child(3){background:#c9eee1}.mock-avatar:nth-child(4){background:#e4f0e9}
+.mock-plus{color:#008069}
+.mock-kicker{color:#008069}.mock-title{color:#111B21}.mock-subtitle{color:#667781}
+.mock-card{background:#fff;border-color:#e9edef;box-shadow:0 3px 12px rgba(17,27,33,.04)}
+.mock-lines i{background:#eef2f0}.mock-reactions{color:#667781}
+.floating-chip{background:#fff;border:1px solid rgba(17,27,33,.1);color:#075E54;box-shadow:0 12px 30px rgba(17,27,33,.1)}
+.chip-icon{color:#00A884}.online-dot{background:#25D366;box-shadow:0 0 10px rgba(37,211,102,.5)}
+.platform-strip{background:#fff;border-color:rgba(17,27,33,.1);color:#075E54}
+.platform-strip span{color:#667781}.platform-strip i{background:#25D366}
+.section-heading h2,.privacy h2,.final-cta h2,.intro-heading h2{color:#111B21}
+.download-card{background:#fff;border:1px solid rgba(17,27,33,.1);box-shadow:0 5px 22px rgba(17,27,33,.045)}
+.download-card.featured{border-color:rgba(37,211,102,.65);box-shadow:0 10px 30px rgba(0,128,105,.08)}
+.download-card h3,.download-card .card-label{color:#075E54}
+.download-card p,.download-card ul,.version,.download-footnote{color:#667781}
+.platform-icon{background:#E7F8DE;color:#075E54}
+.windows-icon{background:#D9FDD3;color:#008069}
+.button-dark{background:#075E54;color:#fff;border-color:#075E54}
+.recommended{background:linear-gradient(135deg,#B9E000,#25D366);color:#075E54}
+.download-card li:before{color:#00A884}
+.download-footnote a,.privacy a{color:#008069;text-decoration-color:#25D366}
+.feature-grid{background:rgba(17,27,33,.1);border-color:rgba(17,27,33,.1)}
+.feature{background:#fff}.feature-symbol{color:#00A884}
+.feature h3,.steps-grid h3{color:#075E54}.feature p{color:#667781}
+.privacy{background:linear-gradient(120deg,#075E54,#128C7E);border:0;color:#fff}
+.privacy .eyebrow{color:#D9FDD3}.privacy h2{color:#fff}.privacy p{color:#E7F8DE}
+.privacy a{color:#fff;text-decoration-color:#B9E000}.privacy-mark{background:rgba(255,255,255,.14);color:#D9FDD3}
+.steps-grid article{background:#fff;border-color:rgba(17,27,33,.1)}
+.steps-grid article>span{background:#E7F8DE;color:#008069}
+.footer{border-top-color:rgba(17,27,33,.12);color:#667781}
+.footer .brand{color:#075E54}
+.toast{background:#075E54;color:#fff}
+@media(max-width:600px){.topbar{background:#F0F2F5}}
