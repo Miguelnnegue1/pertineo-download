@@ -10,7 +10,7 @@
     contactTitle:"Talk to the PERTINEO team",
     contactText:"Have a question, found a problem or need to report a security concern? Email us and describe what happened. Do not include passwords or access codes.",
     contactButton:"Send an email",
-    emailLabel:"OFFICIAL CONTACT EMAIL",
+    emailLabel:"OFFICIAL CONTACT EMAIL", faqSearch:"Search help articles", noResults:"No articles match your search.",
     emailHint:"For general questions, support and security reports.",
     centerKicker:"QUICK ANSWERS",
     centerTitle:"Help center",
@@ -48,7 +48,7 @@
     contactTitle:"Habla con el equipo de PERTINEO",
     contactText:"¿Tienes una pregunta, has encontrado un error o necesitas comunicar un problema de seguridad? Escríbenos desde tu correo electrónico y describe lo ocurrido. No incluyas contraseñas ni códigos de acceso.",
     contactButton:"Enviar un correo",
-    emailLabel:"CORREO OFICIAL DE CONTACTO",
+    emailLabel:"CORREO OFICIAL DE CONTACTO", faqSearch:"Buscar en el centro de ayuda", noResults:"No se encontraron artículos que coincidan con tu búsqueda.",
     emailHint:"Para consultas generales, asistencia y avisos de seguridad.",
     centerKicker:"RESPUESTAS RÁPIDAS",
     centerTitle:"Centro de ayuda",
@@ -137,9 +137,30 @@
 
   function applyCopy() {
     const values = getCopy();
+    document.querySelectorAll("[data-help-placeholder]").forEach(node => {
+      const key = node.dataset.helpPlaceholder;
+      if (values[key]) node.placeholder = values[key];
+    });
     document.querySelectorAll("[data-help-copy]").forEach(node => {
       const key = node.dataset.helpCopy;
       if (values[key]) node.textContent = values[key];
+    });
+  }
+
+  function initSearch() {
+    const input = document.getElementById("help-search");
+    const noResults = document.getElementById("help-no-results");
+    const rows = [...document.querySelectorAll(".help-faq details")];
+    if (!input || !rows.length) return;
+    input.addEventListener("input", () => {
+      const query = input.value.trim().toLocaleLowerCase();
+      let visible = 0;
+      rows.forEach(row => {
+        const match = row.textContent.toLocaleLowerCase().includes(query);
+        row.hidden = !match;
+        if (match) visible++;
+      });
+      if (noResults) noResults.hidden = visible > 0;
     });
   }
 
@@ -179,6 +200,7 @@
 
   function init() {
     initTabs();
+    initSearch();
     applyCopy();
     window.addEventListener("pertineo:localechange", applyCopy);
   }
