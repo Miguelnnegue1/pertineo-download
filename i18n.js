@@ -64,6 +64,15 @@
     translations[locale] = pack;
   });
 
+  // Add the explicit Web destination to the two website actions in every locale.
+  Object.values(translations).forEach(strings => {
+    [4, 9].forEach(index => {
+      if (strings[index] && !/\\bweb\\b/i.test(strings[index])) {
+        strings[index] = strings[index] + " web";
+      }
+    });
+  });
+
   const defaultStrings = translations.es;
   const keys = ["about","features","downloads","privacy","open","heroBadge","heroTitle","heroText","downloadBtn","learnBtn","heroNote","introTitle","introLead","downloadsTitle","downloadsLead","featuresTitle","featuresLead","privacyTitle","privacyLead","privacyLink","finalTitle","finalLead","finalBtn","footerTagline","footerSite","footerSupport","toastAndroid","toastWindows"];
   const selectorMap = {
