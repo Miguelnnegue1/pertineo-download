@@ -15,9 +15,10 @@ document.querySelectorAll('.download-link').forEach(link => {
   link.addEventListener('click', event => {
     event.preventDefault();
     const platform = link.dataset.platform;
-    notify(platform === 'android'
-      ? 'La versión oficial para Android estará disponible próximamente.'
-      : 'El instalador oficial para Windows estará disponible próximamente.');
+    notify(window.PertineoI18n?.getMessage(platform) ||
+      (platform === 'android'
+        ? 'La versión oficial para Android estará disponible próximamente.'
+        : 'El instalador oficial para Windows estará disponible próximamente.'));
   });
 });
 
