@@ -85,14 +85,14 @@
     introTitle: [".intro-heading h2"], introLead: [".intro-lead"], downloadsTitle: [".downloads .section-heading h2"],
     downloadsLead: [".downloads .section-heading p"], featuresTitle: [".features .section-heading h2"], featuresLead: [".features .section-heading p"],
     privacyTitle: [".privacy h2"], privacyLead: [".privacy p"], privacyLink: [".privacy a"], finalTitle: [".final-cta h2"],
-    finalLead: [".final-cta p"], finalBtn: [".final-cta .button"], footerTagline: [".footer > span"], footerSite: [".footer div a:nth-child(1)"],
-    footerSupport: [".footer div a:nth-child(2)"]
+    finalLead: [".final-cta p"], finalBtn: [".final-cta .button"], footerTagline: [".footer > span"],
+    footerSupport: [".footer div a[href=\"#ayuda\"]"]
   };
   const i18nSelectorKeys = {
     about:"about",features:"features",downloads:"downloads",privacy:"privacy",open:"open",heroBadge:"heroBadge",heroTitle:"heroTitle",heroText:"heroText",
     downloadBtn:"downloadBtn",learnBtn:"learnBtn",heroNote:"heroNote",introTitle:"introTitle",introLead:"introLead",downloadsTitle:"downloadsTitle",
     downloadsLead:"downloadsLead",featuresTitle:"featuresTitle",featuresLead:"featuresLead",privacyTitle:"privacyTitle",privacyLead:"privacyLead",
-    privacyLink:"privacyLink",finalTitle:"finalTitle",finalLead:"finalLead",finalBtn:"finalBtn",footerTagline:"footerTagline",footerSite:"footerSite",footerSupport:"footerSupport"
+    privacyLink:"privacyLink",finalTitle:"finalTitle",finalLead:"finalLead",finalBtn:"finalBtn",footerTagline:"footerTagline",footerSupport:"footerSupport"
   };
   function resolveLocale(raw) {
     if (!raw) return "es";
