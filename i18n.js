@@ -34,6 +34,36 @@
     vi: ["Giới thiệu Pertineo","Tính năng","Tải xuống","Quyền riêng tư","Mở Pertineo","ĐỪNG ÉP MÌNH HÒA NHẬP. HÃY THUỘC VỀ.","Kết nối với mọi người.<br><span>Ở bất cứ đâu.</span>","Trò chuyện, cộng đồng và những người quan trọng với bạn. Pertineo đồng hành trên mọi thiết bị.","Tải Pertineo","Khám phá Pertineo","Trải nghiệm kết nối trên mọi thiết bị","Nơi để gần nhau, chia sẻ và <span>thuộc về.</span>","Pertineo là mạng xã hội được thiết kế để đưa mọi người đến gần nhau và tạo không gian cho trò chuyện, sở thích và cộng đồng phát triển.","Pertineo đồng hành cùng bạn.","Chọn thiết bị và giữ kết nối luôn bên bạn.","Trải nghiệm xã hội<br><span>để kết nối thật sự.</span>","Khám phá công cụ xã hội của Pertineo và những cách tham gia mới.","Kết nối an tâm.","Quyền riêng tư và bảo mật là một phần của trải nghiệm số tốt. Hãy xem chính sách để biết thông tin của bạn được xử lý thế nào.","Truy cập Pertineo","Những người thân quen của bạn ở Pertineo.","Truy cập trên web và khám phá cộng đồng của bạn.","Mở Pertineo","Kết nối theo cách của bạn.","Trang web chính thức","Hỗ trợ","Phiên bản Android chính thức sẽ sớm ra mắt.","Bộ cài Windows chính thức sẽ sớm ra mắt."]
   };
 
+
+  const englishBase = translations.en.slice();
+  const partial = {
+    bn: ["Pertineo সম্পর্কে","ফিচার","ডাউনলোড","গোপনীয়তা","Pertineo খুলুন","নিজের মতো থাকুন। অন্তর্ভুক্ত হোন।","সবার সঙ্গে যুক্ত হন।<br><span>যেকোনো স্থান থেকে।</span>","কথোপকথন, কমিউনিটি এবং আপনার প্রিয় মানুষদের সঙ্গে—সব ডিভাইসে Pertineo আপনার সঙ্গে।","Pertineo ডাউনলোড করুন","Pertineo জানুন","সব ডিভাইসে সংযুক্ত অভিজ্ঞতা"],
+    hr: ["O Pertineu","Značajke","Preuzimanja","Privatnost","Otvori Pertineo","NE UKLAPAJ SE. PRIPADAJ.","Poveži se sa svima.<br><span>Odakle god.</span>","Razgovori, zajednice i ljudi koji su ti važni. Pertineo je s tobom na svim uređajima.","Preuzmi Pertineo","Upoznaj Pertineo","Povezano iskustvo na svim uređajima"],
+    cs: ["O Pertineu","Funkce","Stažení","Soukromí","Otevřít Pertineo","NEPŘIZPŮSOBUJ SE. PATŘI SEM.","Spoj se se všemi.<br><span>Odkudkoli.</span>","Konverzace, komunity a lidé, na kterých ti záleží. Pertineo tě doprovází na všech zařízeních.","Stáhnout Pertineo","Poznat Pertineo","Propojený zážitek na všech zařízeních"],
+    da: ["Om Pertineo","Funktioner","Downloads","Privatliv","Åbn Pertineo","TILPAS DIG IKKE. HØR TIL.","Forbind dig med alle.<br><span>Uanset hvor du er.</span>","Samtaler, fællesskaber og mennesker, der betyder noget for dig. Pertineo følger dig på alle enheder.","Download Pertineo","Lær Pertineo at kende","En sammenhængende oplevelse på alle dine enheder"],
+    fi: ["Tietoa Pertineosta","Ominaisuudet","Lataukset","Tietosuoja","Avaa Pertineo","ÄLÄ MUKAUDU. KUULU JOUKKOON.","Yhdistä kaikkiin.<br><span>Missä tahansa.</span>","Keskustelut, yhteisöt ja sinulle tärkeät ihmiset. Pertineo kulkee mukanasi kaikilla laitteillasi.","Lataa Pertineo","Tutustu Pertineoon","Yhtenäinen kokemus kaikilla laitteillasi"],
+    el: ["Σχετικά με το Pertineo","Λειτουργίες","Λήψεις","Απόρρητο","Άνοιγμα Pertineo","ΜΗΝ ΠΡΟΣΑΡΜΟΖΕΣΑΙ. ΑΝΗΚΕ.","Συνδέσου με όλους.<br><span>Από παντού.</span>","Συνομιλίες, κοινότητες και άνθρωποι που έχουν σημασία για εσένα. Το Pertineo είναι μαζί σου σε όλες τις συσκευές.","Λήψη Pertineo","Ανακάλυψε το Pertineo","Μια συνδεδεμένη εμπειρία σε όλες τις συσκευές"],
+    gu: ["Pertineo વિશે","સુવિધાઓ","ડાઉનલોડ્સ","ગોપનીયતા","Pertineo ખોલો","બદલાવાની જરૂર નથી. જોડાયેલા રહો.","દરેક સાથે જોડાઓ.<br><span>ક્યાંયથી પણ.</span>","વાતચીત, સમુદાયો અને તમારા માટે મહત્વના લોકો. Pertineo તમારા દરેક ઉપકરણ પર તમારી સાથે છે.","Pertineo ડાઉનલોડ કરો","Pertineo જાણો","તમારા બધા ઉપકરણો પર જોડાયેલ અનુભવ"],
+    he: ["על Pertineo","תכונות","הורדות","פרטיות","פתיחת Pertineo","אל תתאים את עצמך. תרגיש שייך.","התחבר לכולם.<br><span>מכל מקום.</span>","שיחות, קהילות ואנשים שחשובים לך. Pertineo איתך בכל המכשירים שלך.","הורדת Pertineo","היכרות עם Pertineo","חוויה מחוברת בכל המכשירים שלך"],
+    hu: ["A Pertineóról","Funkciók","Letöltések","Adatvédelem","Pertineo megnyitása","NE ALKALMAZKODJ. TARTOZZ VALAHOVÁ.","Kapcsolódj mindenkihez.<br><span>Bárhonnan.</span>","Beszélgetések, közösségek és fontos emberek. A Pertineo minden eszközödön veled van.","Pertineo letöltése","Ismerd meg a Pertineót","Összekapcsolt élmény minden eszközödön"],
+    ga: ["Maidir le Pertineo","Gnéithe","Íoslódálacha","Príobháideachas","Oscail Pertineo","NÁ HÉIRIGH LEAT. BÍ I DO BHALL.","Déan teagmháil le cách.<br><span>Ó áit ar bith.</span>","Comhráite, pobail agus na daoine is tábhachtaí duit. Tá Pertineo leat ar gach gléas.","Íoslódáil Pertineo","Faigh amach faoi Pertineo","Eispéireas nasctha ar do ghléasanna go léir"],
+    ms: ["Mengenai Pertineo","Ciri","Muat turun","Privasi","Buka Pertineo","JANGAN MENYESUAIKAN DIRI. JADILAH MILIK.","Berhubung dengan semua orang.<br><span>Dari mana-mana sahaja.</span>","Perbualan, komuniti dan orang yang penting bagi anda. Pertineo bersama anda pada semua peranti.","Muat turun Pertineo","Kenali Pertineo","Pengalaman berhubung pada semua peranti"],
+    mr: ["Pertineo बद्दल","वैशिष्ट्ये","डाउनलोड","गोपनीयता","Pertineo उघडा","स्वतःला बदलू नका. आपलेपणा शोधा.","सर्वांशी जोडले जा.<br><span>कुठूनही.</span>","संभाषणे, समुदाय आणि तुमच्यासाठी महत्त्वाची माणसे. Pertineo प्रत्येक डिव्हाइसवर तुमच्यासोबत आहे.","Pertineo डाउनलोड करा","Pertineo जाणून घ्या","सर्व डिव्हाइसवर जोडलेला अनुभव"],
+    nb: ["Om Pertineo","Funksjoner","Nedlastinger","Personvern","Åpne Pertineo","IKKE TILPASS DEG. HØR TIL.","Koble deg til alle.<br><span>Uansett hvor du er.</span>","Samtaler, fellesskap og menneskene som betyr noe for deg. Pertineo er med deg på alle enhetene dine.","Last ned Pertineo","Bli kjent med Pertineo","En sammenkoblet opplevelse på alle enhetene dine"],
+    fa: ["درباره پِرتینیو","امکانات","دانلودها","حریم خصوصی","باز کردن پِرتینیو","خودت باش. به جمع بپیوند.","با همه در ارتباط باش.<br><span>از هر کجا.</span>","گفت‌وگوها، انجمن‌ها و افرادی که برایت مهم‌اند. پِرتینیو در همه دستگاه‌ها همراه توست.","دانلود پِرتینیو","آشنایی با پِرتینیو","تجربه‌ای یکپارچه در همه دستگاه‌ها"],
+    pl: ["O Pertineo","Funkcje","Pobieranie","Prywatność","Otwórz Pertineo","NIE DOPASOWUJ SIĘ. PRZYNALEŻ.","Połącz się ze wszystkimi.<br><span>Z dowolnego miejsca.</span>","Rozmowy, społeczności i ważne dla Ciebie osoby. Pertineo towarzyszy Ci na wszystkich urządzeniach.","Pobierz Pertineo","Poznaj Pertineo","Jedno połączone doświadczenie na wszystkich urządzeniach"],
+    ro: ["Despre Pertineo","Funcții","Descărcări","Confidențialitate","Deschide Pertineo","NU TE CONFORMA. APARȚINE.","Conectează-te cu toți.<br><span>De oriunde.</span>","Conversații, comunități și oamenii importanți pentru tine. Pertineo te însoțește pe toate dispozitivele.","Descarcă Pertineo","Descoperă Pertineo","O experiență conectată pe toate dispozitivele"],
+    sk: ["O Pertineo","Funkcie","Stiahnutie","Súkromie","Otvoriť Pertineo","NEPRISPÔSOBUJ SA. PATRÍŠ SEM.","Spoj sa so všetkými.<br><span>Odkiaľkoľvek.</span>","Rozhovory, komunity a ľudia, na ktorých ti záleží. Pertineo ťa sprevádza na všetkých zariadeniach.","Stiahnuť Pertineo","Spoznaj Pertineo","Prepojený zážitok na všetkých zariadeniach"],
+    sv: ["Om Pertineo","Funktioner","Nedladdningar","Integritet","Öppna Pertineo","ANPASSA DIG INTE. HÖR TILL.","Ta kontakt med alla.<br><span>Var du än är.</span>","Samtal, gemenskaper och människor som betyder mycket för dig. Pertineo följer med dig på alla dina enheter.","Ladda ner Pertineo","Upptäck Pertineo","En uppkopplad upplevelse på alla dina enheter"],
+    th: ["เกี่ยวกับ Pertineo","คุณสมบัติ","ดาวน์โหลด","ความเป็นส่วนตัว","เปิด Pertineo","เป็นตัวเองและเป็นส่วนหนึ่ง","เชื่อมต่อกับทุกคน<br><span>ได้จากทุกที่</span>","บทสนทนา ชุมชน และผู้คนที่สำคัญกับคุณ Pertineo อยู่กับคุณในทุกอุปกรณ์","ดาวน์โหลด Pertineo","รู้จัก Pertineo","ประสบการณ์ที่เชื่อมต่อกันในทุกอุปกรณ์"],
+    ur: ["Pertineo کے بارے میں","خصوصیات","ڈاؤن لوڈز","رازداری","Pertineo کھولیں","خود رہیں۔ تعلق کا احساس پائیں۔","سب سے جڑیں۔<br><span>کہیں سے بھی۔</span>","گفتگو، کمیونٹیز اور وہ لوگ جو آپ کے لیے اہم ہیں۔ Pertineo ہر ڈیوائس پر آپ کے ساتھ ہے۔","Pertineo ڈاؤن لوڈ کریں","Pertineo دریافت کریں","آپ کے تمام آلات پر ایک مربوط تجربہ"]
+  };
+  Object.entries(partial).forEach(([locale, values]) => {
+    const pack = englishBase.slice();
+    values.forEach((value, index) => { pack[index] = value; });
+    translations[locale] = pack;
+  });
+
   const defaultStrings = translations.es;
   const keys = ["about","features","downloads","privacy","open","heroBadge","heroTitle","heroText","downloadBtn","learnBtn","heroNote","introTitle","introLead","downloadsTitle","downloadsLead","featuresTitle","featuresLead","privacyTitle","privacyLead","privacyLink","finalTitle","finalLead","finalBtn","footerTagline","footerSite","footerSupport","toastAndroid","toastWindows"];
   const selectorMap = {
@@ -60,7 +90,7 @@
     const base = value.split("-")[0];
     return locales.some(l => l[0].toLowerCase() === base) ? base : "es";
   }
-  function applyLocale(code) {
+  function applyLocale(code, persist = true) {
     const locale = resolveLocale(code);
     const strings = translations[locale] || defaultStrings;
     keys.forEach((key, index) => {
@@ -91,8 +121,7 @@
     if (current) current.textContent = locale.toUpperCase().replace("-HANS","").replace("-HANT","");
     const trigger = document.getElementById("language-trigger");
     if (trigger) trigger.setAttribute("aria-label", "ES".includes(locale.toUpperCase()) ? "Cambiar idioma" : "Change language");
-    const saved = localStorage.getItem("pertineo-download-language");
-    if (saved !== locale) localStorage.setItem("pertineo-download-language", locale);
+    if (persist) localStorage.setItem("pertineo-download-language", locale);
     window.dispatchEvent(new CustomEvent("pertineo:localechange", { detail: { locale } }));
     return locale;
   }
@@ -108,7 +137,7 @@
       item.dataset.locale = code;
       item.innerHTML = '<span>' + nativeName + '</span><span class="language-option-code">' + code.toUpperCase() + '</span>';
       item.addEventListener("click", () => {
-        applyLocale(code);
+        applyLocale(code, true);
         [...menu.children].forEach(child => child.setAttribute("aria-checked", String(child.dataset.locale === code)));
         menu.hidden = true;
         trigger.setAttribute("aria-expanded","false");
@@ -126,10 +155,14 @@
     document.addEventListener("keydown", event => { if (event.key === "Escape") { close(); trigger.focus(); } });
     const stored = localStorage.getItem("pertineo-download-language");
     const preferred = stored || navigator.languages?.[0] || navigator.language || "es";
-    const selected = applyLocale(preferred);
+    const selected = applyLocale(preferred, false);
     [...menu.children].forEach(child => child.setAttribute("aria-checked", String(child.dataset.locale === selected)));
   }
-  window.PertineoI18n = { applyLocale, locales };
+  window.PertineoI18n = { applyLocale, locales, getMessage: key => {
+    const locale = document.documentElement.lang || "es";
+    const values = translations[locale] || defaultStrings;
+    return values[key === "android" ? 26 : 27] || defaultStrings[key === "android" ? 26 : 27];
+  } };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init, { once: true });
   else init();
 })();
