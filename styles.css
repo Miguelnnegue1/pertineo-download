@@ -238,3 +238,52 @@ html[dir="rtl"] .safety-list li{flex-direction:row}
 .help-search-wrap input{min-width:0;flex:1;height:100%;border:0;outline:0;background:transparent;color:#075E54;font:500 12px inherit}
 .help-search-wrap input::placeholder{color:#8a9990}
 .help-no-results{padding:18px 0;color:#667781;font-size:11px}
+
+
+/* Página de política de privacidad PERTINEO */
+.policy-body{background:#F0F2F5;color:#111B21}
+.policy-top{width:min(1120px,calc(100% - 44px));height:82px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(17,27,33,.12)}
+.policy-top .brand{color:#075E54}
+.policy-top .brand img{width:42px;height:42px;object-fit:contain}
+.policy-back{font-size:12px;font-weight:700;color:#075E54;padding:11px 15px;border:1px solid rgba(17,27,33,.12);border-radius:10px;background:#fff}
+.policy-wrap{width:min(900px,calc(100% - 36px));margin:0 auto;padding:68px 0 75px}
+.policy-hero{max-width:760px;margin:0 auto 34px;text-align:center}
+.policy-hero .eyebrow{justify-content:center}
+.policy-hero h1{font:800 clamp(36px,5vw,54px)/1.12 var(--display);letter-spacing:-2.2px;color:#075E54;margin:18px 0 13px}
+.policy-hero h1 span{background:linear-gradient(transparent 65%,#B9E000 65%);color:#075E54}
+.policy-hero>p{font-size:14px;line-height:1.85;color:#667781;margin-bottom:12px}
+.policy-meta{font-size:10px;color:#667781}
+.policy-document{background:#fff;border:1px solid rgba(17,27,33,.1);border-radius:18px;padding:clamp(23px,5vw,48px);box-shadow:0 12px 40px rgba(17,27,33,.045)}
+.policy-document section{padding:0 0 23px;margin:0 0 24px;border-bottom:1px solid #e8eeea}
+.policy-document section:last-of-type{border-bottom:0;margin-bottom:0}
+.policy-document h2{font:800 18px/1.35 var(--display);letter-spacing:-.3px;color:#075E54;margin:0 0 12px}
+.policy-document p,.policy-document li{font-size:12px;line-height:1.9;color:#52635a}
+.policy-document p{margin:0 0 12px}
+.policy-document ul{padding-left:22px;margin:8px 0 14px;display:grid;gap:8px}
+.policy-document li strong{color:#075E54}
+.policy-document a{color:#008069;text-decoration:underline;text-decoration-color:#25D366;text-underline-offset:3px;overflow-wrap:anywhere}
+.policy-notice{margin:0 0 30px;padding:15px 17px;border-radius:10px;background:#E7F8DE;color:#075E54;font-size:11px;line-height:1.8}
+.policy-owner{border:1px solid #e5eee7;background:#f8fbf8;border-radius:11px;padding:16px 18px;margin:14px 0 15px}
+.policy-owner p{margin:0 0 5px}
+.policy-owner p:last-child{margin-bottom:0}
+.policy-end{display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding-top:24px}
+.policy-end .button{gap:10px}
+.policy-home{font-size:11px;font-weight:700;color:#075E54;text-decoration:underline;text-decoration-color:#25D366;text-underline-offset:3px}
+.policy-contact{padding:14px 16px;background:#f7fbf7;border-radius:10px}
+.policy-disclaimer{margin:20px auto 0;max-width:760px;text-align:center;font-size:10px;line-height:1.8;color:#738079}
+.policy-footer{width:min(1120px,calc(100% - 44px));min-height:90px}
+.policy-footer .brand{color:#075E54}
+.policy-footer>span{font-size:10px;color:#667781}
+.policy-footer div{display:flex;gap:20px}
+.policy-footer div a{font-size:10px;color:#667781}
+@media(max-width:600px){
+ .policy-top{height:70px}
+ .policy-back{font-size:10px;padding:9px 10px}
+ .policy-wrap{padding:48px 0 55px}
+ .policy-hero h1{font-size:38px}
+ .policy-document{border-radius:13px}
+ .policy-document h2{font-size:16px}
+ .policy-document p,.policy-document li{font-size:11px}
+ .policy-footer{padding:18px 0;gap:12px;flex-wrap:wrap}
+ .policy-footer>span{width:100%;order:3}
+}
