@@ -25,6 +25,12 @@
       <a href="#que-es">Qué es Pertineo</a><a href="#experiencia">Funciones</a><a href="#descargas">Descargas</a><a href="#seguridad">Privacidad</a>
     </nav>
     <a class="nav-cta" href="https://pertineo.lovable.app" target="_blank" rel="noopener">Abrir Pertineo <span>↗</span></a>
+    <div class="language-picker" id="language-picker">
+      <button class="language-trigger" id="language-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="language-menu" aria-label="Cambiar idioma">
+        <span class="language-globe" aria-hidden="true">◎</span><span id="language-current">ES</span><span class="language-chevron" aria-hidden="true">▾</span>
+      </button>
+      <div class="language-menu" id="language-menu" role="menu" aria-label="Seleccionar idioma" hidden></div>
+    </div>
   </header>
 
   <main>
@@ -147,6 +153,7 @@
 
   <footer class="footer"><a class="brand" href="#"><img src="/assets/pertineo-official.svg" alt="" width="34" height="34"><span>pertineo<span class="brand-dot">.</span></span></a><span>© <span id="year"></span> Pertineo. Conecta a tu manera.</span><div><a href="https://pertineo.lovable.app" target="_blank" rel="noopener">Sitio oficial</a><a href="mailto:soporte@pertineo.com">Soporte</a></div></footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/i18n.js"></script>
   <script src="/app.js"></script>
 </body>
 </html>
