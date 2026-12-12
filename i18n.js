@@ -76,6 +76,49 @@
   const privacyLabels = {"en":"Privacy","es":"Privacidad","fr":"Confidentialité","de":"Datenschutz","it":"Privacy","pt":"Privacidade","ca":"Privacitat","nl":"Privacy","ar":"الخصوصية","ja":"プライバシー","ko":"개인정보 보호","ru":"Конфиденциальность","zh-Hans":"隐私","zh-Hant":"隱私","hi":"गोपनीयता","tr":"Gizlilik","sv":"Integritet","bn":"গোপনীয়তা","hr":"Privatnost","cs":"Soukromí","da":"Privatliv","fi":"Tietosuoja","el":"Απόρρητο","gu":"ગોપનીયતા","he":"פרטיות","hu":"Adatvédelem","id":"Privasi","ga":"Príobháideachas","ms":"Privasi","mr":"गोपनीयता","nb":"Personvern","fa":"حریم خصوصی","pl":"Prywatność","ro":"Confidențialitate","sk":"Súkromie","th":"ความเป็นส่วนตัว","uk":"Приватність","ur":"رازداری","vi":"Quyền riêng tư"};
   Object.entries(translations).forEach(([locale, strings]) => { strings[19] = privacyLabels[locale] || privacyLabels.en; });
 
+
+  const liveFeatureTranslations = {
+    en: { title:"Stories & live streams", description:"Share photos, videos and moments in your stories. Soon, you’ll be able to go live with group chat and reactions.", status:"Live streams coming soon" },
+    es: { title:"Estados y directos", description:"Comparte fotos, vídeos y momentos en tus estados. Próximamente podrás retransmitir en directo con chat y reacciones para tu grupo.", status:"Directos próximamente" },
+    fr: { title:"Statuts et directs", description:"Partagez des photos, des vidéos et des moments dans vos statuts. Bientôt, vous pourrez diffuser en direct avec le chat et les réactions de votre groupe.", status:"Directs bientôt disponibles" },
+    de: { title:"Status und Livestreams", description:"Teile Fotos, Videos und besondere Momente in deinen Statusmeldungen. Bald kannst du mit Gruppenchat und Reaktionen live gehen.", status:"Livestreams in Kürze" },
+    it: { title:"Stati e dirette", description:"Condividi foto, video e momenti nei tuoi stati. Presto potrai trasmettere in diretta con chat e reazioni del gruppo.", status:"Dirette in arrivo" },
+    pt: { title:"Estados e transmissões ao vivo", description:"Partilha fotos, vídeos e momentos nos teus estados. Em breve, poderás fazer diretos com chat e reações do grupo.", status:"Diretos em breve" },
+    ca: { title:"Estats i directes", description:"Comparteix fotos, vídeos i moments als teus estats. Ben aviat podràs fer retransmissions en directe amb xat i reaccions del grup.", status:"Directes ben aviat" },
+    nl: { title:"Status en livestreams", description:"Deel foto's, video's en momenten in je status. Binnenkort kun je live uitzenden met groepschat en reacties.", status:"Livestreams binnenkort" },
+    ar: { title:"الحالات والبث المباشر", description:"شارك الصور ومقاطع الفيديو واللحظات في حالاتك. قريبًا ستتمكن من البث المباشر مع دردشة المجموعة والتفاعلات.", status:"البث المباشر قريبًا" },
+    bn: { title:"স্ট্যাটাস ও লাইভ সম্প্রচার", description:"আপনার স্ট্যাটাসে ছবি, ভিডিও ও মুহূর্ত শেয়ার করুন। শিগগিরই গ্রুপ চ্যাট ও প্রতিক্রিয়াসহ সরাসরি সম্প্রচার করতে পারবেন।", status:"লাইভ সম্প্রচার শিগগিরই" },
+    hr: { title:"Statusi i prijenosi uživo", description:"Dijeli fotografije, videozapise i trenutke u svojim statusima. Uskoro ćeš moći emitirati uživo uz grupni chat i reakcije.", status:"Prijenosi uživo uskoro" },
+    cs: { title:"Stavy a živá vysílání", description:"Sdílej fotografie, videa a okamžiky ve svých stavech. Brzy budeš moci vysílat živě s týmovým chatem a reakcemi.", status:"Živé vysílání již brzy" },
+    da: { title:"Statusser og livestreams", description:"Del billeder, videoer og øjeblikke i dine statusser. Snart kan du gå live med gruppechat og reaktioner.", status:"Livestreams kommer snart" },
+    fi: { title:"Tilat ja suorat lähetykset", description:"Jaa kuvia, videoita ja hetkiä tilapäivityksissäsi. Pian voit lähettää suoraa videota ryhmäkeskustelun ja reaktioiden kanssa.", status:"Suorat lähetykset tulossa" },
+    el: { title:"Καταστάσεις και ζωντανές μεταδόσεις", description:"Μοιράσου φωτογραφίες, βίντεο και στιγμές στις καταστάσεις σου. Σύντομα θα μπορείς να μεταδίδεις ζωντανά με ομαδική συνομιλία και αντιδράσεις.", status:"Οι ζωντανές μεταδόσεις έρχονται" },
+    gu: { title:"સ્ટેટસ અને લાઇવ પ્રસારણ", description:"તમારા સ્ટેટસમાં ફોટા, વીડિયો અને પળો શેર કરો. ટૂંક સમયમાં તમે ગ્રુપ ચેટ અને પ્રતિક્રિયાઓ સાથે લાઇવ જઈ શકશો.", status:"લાઇવ પ્રસારણ ટૂંક સમયમાં" },
+    he: { title:"סטטוסים ושידורים חיים", description:"שתפו תמונות, סרטונים ורגעים בסטטוסים שלכם. בקרוב תוכלו לשדר בשידור חי עם צ'אט קבוצתי ותגובות.", status:"שידורים חיים בקרוב" },
+    hi: { title:"स्टेटस और लाइव प्रसारण", description:"अपने स्टेटस में फ़ोटो, वीडियो और खास पल साझा करें। जल्द ही आप ग्रुप चैट और प्रतिक्रियाओं के साथ लाइव आ सकेंगे।", status:"लाइव प्रसारण जल्द आ रहे हैं" },
+    hu: { title:"Állapotok és élő közvetítések", description:"Ossz meg fotókat, videókat és pillanatokat az állapotaidban. Hamarosan csoportos chattel és reakciókkal élőben is közvetíthetsz.", status:"Élő közvetítések hamarosan" },
+    id: { title:"Status dan siaran langsung", description:"Bagikan foto, video, dan momen di status Anda. Segera, Anda dapat melakukan siaran langsung dengan obrolan grup dan reaksi.", status:"Siaran langsung segera hadir" },
+    ga: { title:"Stádais agus craoltaí beo", description:"Roinn grianghraif, físeáin agus chuimhneacháin i do stádais. Go luath beidh tú in ann craoladh beo le comhrá grúpa agus frithghníomhartha.", status:"Craoltaí beo ag teacht go luath" },
+    ja: { title:"ステータスとライブ配信", description:"ステータスで写真や動画、日々の瞬間を共有できます。近日中にグループチャットやリアクション付きのライブ配信にも対応予定です。", status:"ライブ配信は近日公開" },
+    ko: { title:"상태와 라이브 방송", description:"상태에 사진, 동영상, 순간을 공유하세요. 곧 그룹 채팅과 반응 기능을 갖춘 라이브 방송을 시작할 수 있습니다.", status:"라이브 방송 곧 공개" },
+    ms: { title:"Status dan siaran langsung", description:"Kongsi foto, video dan detik dalam status anda. Tidak lama lagi, anda boleh bersiaran langsung dengan sembang kumpulan dan reaksi.", status:"Siaran langsung tidak lama lagi" },
+    mr: { title:"स्टेटस आणि थेट प्रक्षेपण", description:"तुमच्या स्टेटसमध्ये फोटो, व्हिडिओ आणि क्षण शेअर करा. लवकरच तुम्ही ग्रुप चॅट आणि प्रतिक्रियांसह थेट प्रसारण करू शकाल.", status:"थेट प्रक्षेपण लवकरच" },
+    nb: { title:"Statuser og direktesendinger", description:"Del bilder, videoer og øyeblikk i statusene dine. Snart kan du sende direkte med gruppechat og reaksjoner.", status:"Direktesendinger kommer snart" },
+    fa: { title:"وضعیت‌ها و پخش زنده", description:"عکس‌ها، ویدیوها و لحظه‌های خود را در وضعیت‌ها به اشتراک بگذارید. به‌زودی می‌توانید با گفت‌وگوی گروهی و واکنش‌ها پخش زنده داشته باشید.", status:"پخش زنده به‌زودی" },
+    pl: { title:"Statusy i transmisje na żywo", description:"Udostępniaj zdjęcia, filmy i chwile w swoich statusach. Wkrótce będzie można transmitować na żywo z czatem grupowym i reakcjami.", status:"Transmisje na żywo wkrótce" },
+    ro: { title:"Statusuri și transmisiuni live", description:"Distribuie fotografii, videoclipuri și momente în statusurile tale. În curând vei putea transmite live cu chat de grup și reacții.", status:"Transmisiuni live în curând" },
+    ru: { title:"Статусы и прямые эфиры", description:"Делитесь фотографиями, видео и моментами в статусах. Скоро можно будет вести прямые эфиры с групповым чатом и реакциями.", status:"Прямые эфиры скоро появятся" },
+    "zh-Hans": { title:"动态与直播", description:"在动态中分享照片、视频和生活片段。即将支持带有群聊和互动反应的实时直播。", status:"直播即将推出" },
+    sk: { title:"Stavy a živé vysielania", description:"Zdieľaj fotografie, videá a okamihy vo svojich stavoch. Čoskoro budeš môcť vysielať naživo so skupinovým chatom a reakciami.", status:"Živé vysielania už čoskoro" },
+    sv: { title:"Statusar och livesändningar", description:"Dela foton, videor och ögonblick i dina statusar. Snart kan du sända live med gruppchatt och reaktioner.", status:"Livesändningar kommer snart" },
+    th: { title:"สเตตัสและไลฟ์สด", description:"แชร์รูปภาพ วิดีโอ และช่วงเวลาต่าง ๆ ในสเตตัสของคุณ เร็ว ๆ นี้คุณจะไลฟ์สดพร้อมแชตกลุ่มและรีแอ็กชันได้", status:"ไลฟ์สดเร็ว ๆ นี้" },
+    "zh-Hant": { title:"動態與直播", description:"在動態中分享照片、影片和生活片段。即將支援附有群組聊天和互動回應的即時直播。", status:"直播即將推出" },
+    tr: { title:"Durumlar ve canlı yayınlar", description:"Durumlarında fotoğraf, video ve anlarını paylaş. Yakında grup sohbeti ve tepkilerle canlı yayın yapabileceksin.", status:"Canlı yayınlar yakında" },
+    uk: { title:"Статуси та прямі трансляції", description:"Діліться фотографіями, відео та моментами у своїх статусах. Незабаром можна буде вести прямі трансляції з груповим чатом і реакціями.", status:"Прямі трансляції незабаром" },
+    ur: { title:"اسٹیٹس اور لائیو نشریات", description:"اپنے اسٹیٹس میں تصاویر، ویڈیوز اور لمحات شیئر کریں۔ جلد ہی آپ گروپ چیٹ اور ردعمل کے ساتھ لائیو نشر کر سکیں گے۔", status:"لائیو نشریات جلد آرہی ہیں" },
+    vi: { title:"Trạng thái và phát trực tiếp", description:"Chia sẻ ảnh, video và khoảnh khắc trong trạng thái của bạn. Sắp tới, bạn có thể phát trực tiếp cùng trò chuyện nhóm và biểu cảm.", status:"Sắp có phát trực tiếp" }
+  };
+
   const defaultStrings = translations.es;
   const keys = ["about","features","downloads","privacy","open","heroBadge","heroTitle","heroText","downloadBtn","learnBtn","heroNote","introTitle","introLead","downloadsTitle","downloadsLead","featuresTitle","featuresLead","privacyTitle","privacyLead","privacyLink","finalTitle","finalLead","finalBtn","footerTagline","footerSite","footerSupport","toastAndroid","toastWindows"];
   const selectorMap = {
@@ -126,6 +169,10 @@
         }
       });
     });
+    const liveFeature = liveFeatureTranslations[locale] || liveFeatureTranslations.en;
+    document.querySelectorAll("[data-live-feature-title]").forEach(element => { element.textContent = liveFeature.title; });
+    document.querySelectorAll("[data-live-feature-description]").forEach(element => { element.textContent = liveFeature.description; });
+    document.querySelectorAll("[data-live-feature-status]").forEach(element => { element.textContent = liveFeature.status; });
     document.documentElement.lang = locale;
     const rtl = locales.find(l => l[0] === locale)?.[3] === "rtl";
     document.documentElement.dir = rtl ? "rtl" : "ltr";
