@@ -1,6 +1,6 @@
 (() => {
   const english = {
-    eyebrow:"PERTINEO SUPPORT",
+    eyebrow:"PERTINEO SUPPORT", navHelp:"Help", footerHelp:"Help & safety", footerContact:"Contact us",
     title:"Need help?",
     subtitle:"Find answers, contact our team and learn how to keep your account safe.",
     tabContact:"Contact us",
@@ -38,7 +38,7 @@
   };
 
   const spanish = {
-    eyebrow:"SOPORTE PERTINEO",
+    eyebrow:"SOPORTE PERTINEO", navHelp:"Ayuda", footerHelp:"Ayuda y seguridad", footerContact:"Contáctanos",
     title:"¿Necesitas ayuda?",
     subtitle:"Encuentra respuestas, ponte en contacto con nosotros y aprende a mantener tu cuenta protegida.",
     tabContact:"Contáctanos",
@@ -89,7 +89,7 @@
     "zh-Hans":["PERTINEO 支持","需要帮助吗？","查找答案、联系团队，并了解如何保护你的账户。","联系我们","帮助中心","安全提示","我们随时为你提供帮助","联系 PERTINEO 团队","如有问题，请通过官方邮箱联系我们。请勿发送密码或访问验证码。","发送邮件"],
     "zh-Hant":["PERTINEO 支援","需要協助嗎？","尋找答案、聯絡團隊，並了解如何保護你的帳戶。","聯絡我們","說明中心","安全提醒","我們隨時為你提供協助","聯絡 PERTINEO 團隊","如有問題，請透過官方電子郵件聯絡我們。請勿傳送密碼或存取驗證碼。","寄送電子郵件"],
     hi:["PERTINEO सहायता","क्या आपको मदद चाहिए?","जवाब पाएँ, हमारी टीम से संपर्क करें और अपना खाता सुरक्षित रखना सीखें।","संपर्क करें","सहायता केंद्र","सुरक्षा सूचना","हम आपकी मदद के लिए यहाँ हैं","PERTINEO टीम से बात करें","कोई सवाल या समस्या है? आधिकारिक ईमेल पर लिखें। पासवर्ड या एक्सेस कोड न भेजें।","ईमेल भेजें"],
-    tr:["PERTINEO DESTEĞİ","Yardıma mı ihtiyacın var?","Yanıtları bul, ekibimizle iletişime geç ve hesabını nasıl koruyacağını öğren.","Bize ulaşın","Yardım merkezi","Güvenlik uyarısı","YARDIM ETMEK İÇİN BURADAYIZ","PERTINEO ekibiyle görüş","Sorun veya sorun mu yaşadın? Resmî e-posta adresimize yaz. Şifre veya erişim kodu gönderme.","E-posta gönder"],
+    tr:["PERTINEO DESTEĞİ","Yardıma mı ihtiyacın var?","Yanıtları bul, ekibimizle iletişime geç ve hesabını nasıl koruyacağını öğren.","Bize ulaşın","Yardım merkezi","Güvenlik uyarısı","YARDIM ETMEK İÇİN BURADAYIZ","PERTINEO ekibiyle görüş","Bir sorun mu yaşadın? Resmî e-posta adresimize yaz. Şifre veya erişim kodu gönderme.","E-posta gönder"],
     sv:["PERTINEO-SUPPORT","Behöver du hjälp?","Hitta svar, kontakta vårt team och lär dig hur du skyddar ditt konto.","Kontakta oss","Hjälpcenter","Säkerhetsmeddelande","VI FINNS HÄR FÖR ATT HJÄLPA","Kontakta PERTINEO-teamet","Har du en fråga eller ett problem? Mejla oss via den officiella adressen. Skicka aldrig lösenord eller åtkomstkoder.","Skicka e-post"]
   };
 
@@ -105,6 +105,9 @@
       const row = labels[base];
       ["eyebrow","title","subtitle","tabContact","tabCenter","tabSafety","contactKicker","contactTitle","contactText","contactButton"].forEach((key,i) => values[key] = row[i]);
     }
+    values.footerHelp ??= "Help & safety";
+    values.footerContact ??= "Contact us";
+    values.navHelp ??= "Help";
     return values;
   }
 
