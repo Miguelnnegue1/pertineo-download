@@ -194,7 +194,7 @@ html[dir="rtl"] .nav-links{direction:rtl}
 .help-section{padding-top:95px;padding-bottom:100px}
 .help-shell{max-width:880px;margin:0 auto;background:#fff;border:1px solid rgba(17,27,33,.1);border-radius:18px;overflow:hidden;box-shadow:0 12px 40px rgba(17,27,33,.055)}
 .help-tabs{display:grid;grid-template-columns:repeat(3,1fr);background:#f7f9f7;border-bottom:1px solid #e6ebe7}
-.help-tab{display:flex;align-items:center;justify-content:center;gap:10px;min-height:66px;padding:12px 15px;border:0;border-bottom:3px solid transparent;background:transparent;color:#667781;font:700 12px inherit;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
+.help-tab{display:flex;align-items:center;justify-content:center;gap:10px;min-height:66px;padding:12px 15px;border:0;border-bottom:3px solid transparent;background:transparent;color:#667781;font-family:inherit;font-size:12px;font-weight:700;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
 .help-tab:hover{background:#eef8ee;color:#075E54}
 .help-tab.is-active{background:#fff;color:#075E54;border-bottom-color:#25D366}
 .help-tab-icon{display:grid;place-items:center;width:27px;height:27px;border-radius:9px;background:#E7F8DE;color:#008069;font-size:15px}
