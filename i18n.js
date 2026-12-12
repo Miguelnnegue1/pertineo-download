@@ -73,6 +73,9 @@
     });
   });
 
+  const privacyLabels = {"en":"Privacy","es":"Privacidad","fr":"Confidentialité","de":"Datenschutz","it":"Privacy","pt":"Privacidade","ca":"Privacitat","nl":"Privacy","ar":"الخصوصية","ja":"プライバシー","ko":"개인정보 보호","ru":"Конфиденциальность","zh-Hans":"隐私","zh-Hant":"隱私","hi":"गोपनीयता","tr":"Gizlilik","sv":"Integritet","bn":"গোপনীয়তা","hr":"Privatnost","cs":"Soukromí","da":"Privatliv","fi":"Tietosuoja","el":"Απόρρητο","gu":"ગોપનીયતા","he":"פרטיות","hu":"Adatvédelem","id":"Privasi","ga":"Príobháideachas","ms":"Privasi","mr":"गोपनीयता","nb":"Personvern","fa":"حریم خصوصی","pl":"Prywatność","ro":"Confidențialitate","sk":"Súkromie","th":"ความเป็นส่วนตัว","uk":"Приватність","ur":"رازداری","vi":"Quyền riêng tư"};
+  Object.entries(translations).forEach(([locale, strings]) => { strings[19] = privacyLabels[locale] || privacyLabels.en; });
+
   const defaultStrings = translations.es;
   const keys = ["about","features","downloads","privacy","open","heroBadge","heroTitle","heroText","downloadBtn","learnBtn","heroNote","introTitle","introLead","downloadsTitle","downloadsLead","featuresTitle","featuresLead","privacyTitle","privacyLead","privacyLink","finalTitle","finalLead","finalBtn","footerTagline","footerSite","footerSupport","toastAndroid","toastWindows"];
   const selectorMap = {
